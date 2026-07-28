@@ -1,0 +1,6 @@
+{
+  "name": "BBM Supermart",
+  "description": "Official web store, product catalog, and customer care portal for BBM Supermart in Rantya, Jos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
